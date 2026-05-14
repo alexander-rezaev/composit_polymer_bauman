@@ -138,6 +138,9 @@ reports/
 
 ## Запуск приложения
 
+Приложение развернуто в общем доступе и доступно по ссылке:
+https://compositpolymerbauman-gm7kftmcf62cjhpr8xyaxn.streamlit.app/
+
 Требования: Python 3.10+, зависимости из `app/requirements.txt`.
 
 ```bash
